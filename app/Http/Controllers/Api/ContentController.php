@@ -12,7 +12,7 @@ class ContentController extends Controller
 {
 public function repurpose(StoreContentRequest $request)
 {
-    $rawContent = $request->user()->rawContents()->create([
+    $rawContent = auth()->user()->rawContents()->create([
         'blueprint_id' => $request->validated('blueprint_id'),
         'content'      => $request->validated('content'),
         'status'       => 'pending',
