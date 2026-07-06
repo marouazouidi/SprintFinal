@@ -16,6 +16,7 @@ class BlueprintResource extends JsonResource
     {
         return [
             'id' => $this -> id,
+            'name' => $this -> name,
             'tone' => $this -> tone,
             'max_characters' => $this -> max_characters,
             'max_hashtags' => $this -> max_hashtags,
